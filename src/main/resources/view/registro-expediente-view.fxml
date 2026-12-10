@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="620.0" prefWidth="680.0" spacing="14.0" stylesheets="@estilo.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.duoc.controller.RegistroExpedienteController">
+    <padding>
+        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+    </padding>
+
+    <Label fx:id="lblTituloForm" text="Registro / Edición de Expediente" />
+
+    <GridPane hgap="10.0" vgap="10.0">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="240.0" minWidth="150.0" prefWidth="210.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="200.0" prefWidth="400.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="30.0" prefHeight="32.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+        <children>
+            <Label text="Tipo de Expediente:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <ComboBox fx:id="cmbTipoExpediente" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+            <Label text="Código Bitácora:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtCodigoBitacora" promptText="Ej: BIT-1880-01" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+            <Label text="Territorio / Isla:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="txtTerritorio" promptText="Ej: ISLA-W" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+            <Label text="Comunidad / Familia:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextField fx:id="txtComunidad" promptText="Nombre de comunidad o familia" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+            <Label text="Año de Registro:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+            <TextField fx:id="txtAnioRegistro" promptText="Ej: 1880" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+            <Label text="Distancia (km):" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+            <TextField fx:id="txtDistanciaKm" promptText="Ej: 45.5" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+            <Label text="Estado:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+            <ComboBox fx:id="cmbEstado" maxWidth="Infinity" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+            <Label text="RUT Historiador:" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+            <TextField fx:id="txtRutHistoriador" promptText="Ej: 12.345.678-9" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+            <Label text="Nombre Historiador:" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+            <TextField fx:id="txtNombreHistoriador" promptText="Nombre completo" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+
+            <Label text="Especialidad Historiador:" GridPane.columnIndex="0" GridPane.rowIndex="9" />
+            <TextField fx:id="txtEspecialidadHistoriador" promptText="Ej: Historia Oral Austral" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+
+            <Label text="Atributo Específico 1:" GridPane.columnIndex="0" GridPane.rowIndex="10" />
+            <TextField fx:id="txtCampoExtra1" promptText="Ej: Testigos / Lengua / Topónimos" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+
+            <Label text="Atributo Específico 2:" GridPane.columnIndex="0" GridPane.rowIndex="11" />
+            <TextField fx:id="txtCampoExtra2" promptText="Ej: Duración / Fojas / Coordenadas" GridPane.columnIndex="1" GridPane.rowIndex="11" />
+        </children>
+    </GridPane>
+
+    <Label fx:id="lblError" alignment="CENTER" prefWidth="620.0" text="" />
+
+    <HBox alignment="CENTER" spacing="12.0">
+        <children>
+            <Button fx:id="btnGuardar" onAction="#handleGuardar" prefHeight="38.0" prefWidth="140.0" text="Guardar" />
+            <Button fx:id="btnCancelar" onAction="#handleCancelar" prefHeight="38.0" prefWidth="140.0" text="Cancelar" />
+        </children>
+    </HBox>
+</VBox>
